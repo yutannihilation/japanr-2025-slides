@@ -1,0 +1,4 @@
+- source: index.qmd
+  quarto-pub:
+    - id: 9b3fbc0d-663b-457e-a9d7-0f8832c547a3
+      url: https://yutani.quarto.pub/japanr-2025-sedonadb
